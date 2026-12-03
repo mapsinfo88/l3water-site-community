@@ -1,0 +1,11 @@
+﻿字典编码,字典项编码,显示名,排序,启用,备注
+EVENTLEVEL,1,普通,1,是,事件等级
+EVENTLEVEL,2,急,2,是,
+EVENTLEVEL,3,紧急,3,是,
+EVENTSOURCE,1,设备报警,1,是,事件来源
+EVENTSOURCE,2,漏控信息,2,是,
+EVENTSOURCE,3,客服系统,3,是,
+EVENTSOURCE,4,巡检数据上报,4,是,
+TASKSTATE,0,未派发,1,是,任务状态示例
+TASKSTATE,1,处理中,2,是,
+TASKSTATE,2,已完成,3,是,

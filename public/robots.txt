@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mapsinfo88.github.io/l3water-site-community/sitemap.xml

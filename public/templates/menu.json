@@ -1,0 +1,13 @@
+{
+  "comment": "顶层模块示例。实际部署时以服务端下发为准，本文件仅演示结构。",
+  "menus": [
+    { "name": "总览", "path": "/home", "rank": 1, "enabled": true },
+    { "name": "实时监测", "path": "/monitor", "rank": 2, "enabled": true },
+    { "name": "报警受理", "path": "/alarm", "rank": 3, "enabled": true },
+    { "name": "事件工作台", "path": "/dispatch/events", "rank": 4, "enabled": true },
+    { "name": "任务工作台", "path": "/dispatch/work", "rank": 5, "enabled": true },
+    { "name": "空间展示", "path": "/gis", "rank": 6, "enabled": true },
+    { "name": "流程管理", "path": "/bpm", "rank": 7, "enabled": false },
+    { "name": "系统管理", "path": "/system", "rank": 8, "enabled": true }
+  ]
+}
