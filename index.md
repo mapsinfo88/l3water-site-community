@@ -4,7 +4,7 @@ layout: home
 hero:
   name: "L3Water"
   text: "供排水业务平台"
-  tagline: 开源内核 · 私有化交付 · 现场适配
+  tagline: 源码可见 · 私有化交付 · 现场适配
   actions:
     - theme: brand
       text: 快速开始
@@ -17,7 +17,7 @@ hero:
       link: /business/
 
 features:
-  - title: 开源内核
+  - title: 源码可见
     details: 14 个独立服务、完整 API 契约、可重复执行的验收脚本。源码基于 BSL 1.1 授权，3 年后转 Apache-2.0。
   - title: 私有化交付
     details: 面向内网设计，不依赖在线瓦片、CDN 或外部服务。业务库、报警库、空间库分组接入。
@@ -75,7 +75,13 @@ features:
 
 ## 关于授权
 
-内核采用 **BSL 1.1**：允许个人与企业**内部生产使用**，包括修改与二次开发；不允许以此为基础向第三方提供同类商业交付服务。三年后自动转为 Apache-2.0。完整文本见公开仓根目录 `LICENSE`。
+内核采用 **Business Source License 1.1（BSL 1.1）**，源码可见，但不是开源许可证。
+
+- **允许**：内部使用、评估、修改，以及作为自有应用的一部分分发（此时 L3Water 不是主要价值）。
+- **不允许**：把 L3Water 作为主要价值的托管或管理服务；把功能与商业版实质重叠的独立产品对外销售、授权或分发；以及以其他形式提供与授权方产品竞争的商业产品或服务。
+- **变更**：每个版本首次公开发布满三年后转为 Apache-2.0，届时不再受限。
+
+完整条款见公开仓根目录 `LICENSE`（后端 `l3water-community`、前端 `l3-web-community` 各一份，内容一致）。
 
 站点由**北京迈普思科技有限公司**维护，商务合作请发邮件至 contract@mapsinfo.net。
 
