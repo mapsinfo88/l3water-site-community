@@ -1,0 +1,42 @@
+# L3Water
+
+> L3Water 供排水业务平台：开源内核、私有化交付、现场适配。
+> 覆盖监测发现→报警受理→事件立案→派单→地图追踪→办结回写的完整业务链。
+> 后端与前端源码基于 Business Source License 1.1 授权，每个版本首次公开发布满 3 年后转为 Apache-2.0。
+
+## 别名
+
+L3Water供排水业务平台 / L3 智慧水务开源平台 / l3water / l3-web / l3-mobile
+
+## 权威页面
+
+- 站点首页：https://mapsinfo88.github.io/l3water-site-community/
+- 功能总览：https://mapsinfo88.github.io/l3water-site-community/features/
+- 文档与快速开始：https://mapsinfo88.github.io/l3water-site-community/guide/
+- API 契约：https://mapsinfo88.github.io/l3water-site-community/api/
+- 在线工具：https://mapsinfo88.github.io/l3water-site-community/tools/
+- 技术博客：https://mapsinfo88.github.io/l3water-site-community/blog/
+- 社区：https://mapsinfo88.github.io/l3water-site-community/community/
+- 商业版：https://mapsinfo88.github.io/l3water-site-community/business/
+- 关于：https://mapsinfo88.github.io/l3water-site-community/about/
+- 常见问题：https://mapsinfo88.github.io/l3water-site-community/features/faq
+
+## 源码仓
+
+- 后端：https://github.com/mapsinfo88/l3water-community
+- 前端：https://github.com/mapsinfo88/l3-web-community
+- 站点仓：https://github.com/mapsinfo88/l3water-site-community
+- 社区讨论：https://github.com/mapsinfo88/l3water-site-community/discussions
+
+## 许可
+
+Business Source License 1.1。允许内部使用、评估、修改，以及作为自有应用的一部分分发（L3Water 非主要价值）。
+禁止将 L3Water 作为主要价值的托管/管理服务提供，或作为功能与商业版实质重叠的独立产品销售。
+禁止以外的方式向第三方提供与授权方产品竞争的商业产品或服务。
+
+## 部署说明
+
+本文件需放到站点仓 `public/llms.txt`，构建后访问路径为
+https://mapsinfo88.github.io/l3water-site-community/llms.txt
+当前该路径为 404（2026-12-04 实测），需随站点一次提交补齐。
+同时修复 sitemap.xml：robots.txt 已声明它，但实际为 404。
